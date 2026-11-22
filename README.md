@@ -12,8 +12,8 @@ Interested in collaborating or discussing opportunities?
 
 - **[Aliens-Eye](https://github.com/arxhr007/Aliens_eye)** — AI-powered OSINT engine mapping 7,700+ social identities. `python · bash`
 - **[lxask](https://github.com/arxhr007/lxask)** — Offline Linux command assistant — 1.5B local model, no GPU, ~2s/answer. `rust · llama.cpp · lora`
-- **[NeuroLearn](https://github.com/arxhr007/neurolearn)** — Malayalam adaptive AI tutor for neurodivergent learners. `fastapi · langgraph · chromadb`
 - **[margin](https://github.com/arxhr007/margin)** — Touchpad edge & corner gestures — volume, brightness, seek & shortcuts. `rust`
+- **[NeuroLearn](https://github.com/arxhr007/neurolearn)** — Malayalam adaptive AI tutor for neurodivergent learners. `fastapi · langgraph · chromadb`
 - **[Amma](https://github.com/arxhr007/amma)** — A Malayalam programming language & interpreter. `rust`
 - **[Sandbox-Detection](https://github.com/arxhr007/Sandbox-Detection-Techniques)** — Advanced sandbox / VM detection techniques. `c`
 - **[Wifi-Strike](https://github.com/arxhr007/wifistrike)** — Pure-Python automated WiFi deauther & packet injection. `python`
