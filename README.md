@@ -27,7 +27,7 @@ Interested in collaborating or discussing opportunities?
 - **redis/redis-py** [#4556](https://github.com/redis/redis-py/pull/4556) — `CLIENT LIST` split on newlines only, fixing corrupted parsing
 - **docker/docker-agent** [#4787](https://github.com/docker/docker-agent/pull/4787) — safety classifier no longer auto-approves file-writing `sort` / `tree` options
 - **VirusTotal/yara-x** [#833](https://github.com/VirusTotal/yara-x/pull/833) [#829](https://github.com/VirusTotal/yara-x/pull/829) — `--ignore-module` covers native modules, plus `magic` module docs
-- **projectdiscovery/nuclei** [#7959](https://github.com/projectdiscovery/nuclei/pull/7959) — `-validate` fails on missing template paths instead of silently passing
+- **projectdiscovery/nuclei** [#8109](https://github.com/projectdiscovery/nuclei/pull/8109) — caches DSL expressions, improving evaluation performance by up to 9.25×
 - **radareorg/radare2** [#27203](https://github.com/radareorg/radare2/pull/27203) [#27204](https://github.com/radareorg/radare2/pull/27204) — value ruler for `p==` histogram; `Cs` rejects unexpected arguments
 - **microsoft/typespec** [#12465](https://github.com/microsoft/typespec/pull/12465) — formatter handles comments inside imports & empty literals
 
@@ -35,6 +35,7 @@ also:
 awslabs/llrt [#1864](https://github.com/awslabs/llrt/pull/1864) [#1865](https://github.com/awslabs/llrt/pull/1865) ·
 python-pillow/Pillow [#10381](https://github.com/python-pillow/Pillow/pull/10381) ·
 projectdiscovery/httpx [#2693](https://github.com/projectdiscovery/httpx/pull/2693) ·
+projectdiscovery/nuclei [#7959](https://github.com/projectdiscovery/nuclei/pull/7959) .
 projectdiscovery/subfinder [#1986](https://github.com/projectdiscovery/subfinder/pull/1986) ·
 bettercap [#1313](https://github.com/bettercap/bettercap/pull/1313) ·
 strace [#434](https://github.com/strace/strace/pull/434) ·
