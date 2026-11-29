@@ -1,7 +1,5 @@
-# Aaron Thomas
-
 CSE undergrad · full-stack & AI/ML engineer · from Rust interpreters to government CMS & LMS platforms.
-Ex-cybersecurity & reverse engineering — now building LLM apps and AI agents.
+used to do cybersecurity & reverse engineering — now building LLM apps and AI agents.
 
 [portfolio](https://arxhr007.github.io/) · [personal](https://arxhr007.vercel.app) · [blog](https://arxhr007.github.io/blog) · [resume](https://arxhr007.github.io/Aaron_Thomas.pdf) 
 
@@ -11,10 +9,10 @@ Interested in collaborating or discussing opportunities?
 ### projects :
 
 - **[Aliens-Eye](https://github.com/arxhr007/Aliens_eye)** — AI-powered OSINT engine mapping 7,700+ social identities. `python · bash`
-- **[lxask](https://github.com/arxhr007/lxask)** — Offline Linux command assistant — 1.5B local model, no GPU, ~2s/answer. `rust · llama.cpp · lora`
-- **[margin](https://github.com/arxhr007/margin)** — Touchpad edge & corner gestures — volume, brightness, seek & shortcuts. `rust`
+- **[lxask](https://github.com/arxhr007/lxask)** — Offline Linux command assistant, 1.5B local model, no GPU, ~2s/answer. `rust · llama.cpp · lora`
 - **[NeuroLearn](https://github.com/arxhr007/neurolearn)** — Malayalam adaptive AI tutor for neurodivergent learners. `fastapi · langgraph · chromadb`
 - **[Amma](https://github.com/arxhr007/amma)** — A Malayalam programming language & interpreter. `rust`
+- **[margin](https://github.com/arxhr007/margin)** — Touchpad edge & corner gestures — volume, brightness, seek & shortcuts. `rust`
 - **[Sandbox-Detection](https://github.com/arxhr007/Sandbox-Detection-Techniques)** — Advanced sandbox / VM detection techniques. `c`
 - **[Wifi-Strike](https://github.com/arxhr007/wifistrike)** — Pure-Python automated WiFi deauther & packet injection. `python`
 
@@ -31,7 +29,7 @@ Interested in collaborating or discussing opportunities?
 - **radareorg/radare2** [#27203](https://github.com/radareorg/radare2/pull/27203) [#27204](https://github.com/radareorg/radare2/pull/27204) — value ruler for `p==` histogram; `Cs` rejects unexpected arguments
 - **microsoft/typespec** [#12465](https://github.com/microsoft/typespec/pull/12465) — formatter handles comments inside imports & empty literals
 
-also:
+### also:
 awslabs/llrt [#1864](https://github.com/awslabs/llrt/pull/1864) [#1865](https://github.com/awslabs/llrt/pull/1865) ·
 python-pillow/Pillow [#10381](https://github.com/python-pillow/Pillow/pull/10381) ·
 projectdiscovery/httpx [#2693](https://github.com/projectdiscovery/httpx/pull/2693) ·
@@ -43,10 +41,10 @@ mvt [#984](https://github.com/mvt-project/mvt/pull/984) ·
 frida-tools [#209](https://github.com/frida/frida-tools/pull/209) ·
 fastfetch [#2694](https://github.com/fastfetch-cli/fastfetch/pull/2694) [#2695](https://github.com/fastfetch-cli/fastfetch/pull/2695) [#2696](https://github.com/fastfetch-cli/fastfetch/pull/2696) ·
 opentelemetry-collector-contrib [#52648](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52648) ·
-amazon-documentdb-tools [#217](https://github.com/awslabs/amazon-documentdb-tools/pull/217) ·
+awslabs/amazon-documentdb-tools [#217](https://github.com/awslabs/amazon-documentdb-tools/pull/217) ·
 graphql-core [#295](https://github.com/graphql-python/graphql-core/pull/295) ·
 tabularis [#1355](https://github.com/TabularisDB/tabularis/pull/1355) ·
 Orkas [#140](https://github.com/Orkas-AI/Orkas/pull/140) ·
 wigolo [#667](https://github.com/KnockOutEZ/wigolo/pull/667) ·
-amazon-eks-pod-identity-webhook [#323](https://github.com/aws/amazon-eks-pod-identity-webhook/pull/323) ·
+aws/amazon-eks-pod-identity-webhook [#323](https://github.com/aws/amazon-eks-pod-identity-webhook/pull/323) ·
 CrowdStrike/falconpy [#1523](https://github.com/CrowdStrike/falconpy/pull/1523)
