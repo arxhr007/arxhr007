@@ -47,4 +47,6 @@ tabularis [#1355](https://github.com/TabularisDB/tabularis/pull/1355) ·
 Orkas [#140](https://github.com/Orkas-AI/Orkas/pull/140) ·
 wigolo [#667](https://github.com/KnockOutEZ/wigolo/pull/667) ·
 aws/amazon-eks-pod-identity-webhook [#323](https://github.com/aws/amazon-eks-pod-identity-webhook/pull/323) ·
-CrowdStrike/falconpy [#1523](https://github.com/CrowdStrike/falconpy/pull/1523)
+CrowdStrike/falconpy [#1523](https://github.com/CrowdStrike/falconpy/pull/1523) ·
+GitNexus [#4276](https://github.com/abhigyanpatwari/GitNexus/pull/4276)
+
