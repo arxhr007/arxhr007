@@ -16,37 +16,44 @@ Interested in collaborating or discussing opportunities?
 - **[Sandbox-Detection](https://github.com/arxhr007/Sandbox-Detection-Techniques)** — Advanced sandbox / VM detection techniques. `c`
 - **[Wifi-Strike](https://github.com/arxhr007/wifistrike)** — Pure-Python automated WiFi deauther & packet injection. `python`
 
-### Open-Source contributions :
 
-- **apache/airflow** [#76142](https://github.com/apache/airflow/pull/76142) — secrets masker no longer leaks part of a secret when another secret is its prefix
-- **bitwarden/clients** [#24423](https://github.com/bitwarden/clients/pull/24423) — preventing silent loss of password and OTP data during imports
-- **ggml-org/llama.cpp** [#31631](https://github.com/ggml-org/llama.cpp/pull/31631) — `gguf-py` validates every tokenizer merge pair, catching malformed GGUF files early
-- **apache/kafka** [#24069](https://github.com/apache/kafka/pull/24069) — `ByteBufferAccessor` rejects negative sizes, hardening deserialization
-- **redis/redis-py** [#4556](https://github.com/redis/redis-py/pull/4556) — `CLIENT LIST` split on newlines only, fixing corrupted parsing
-- **docker/docker-agent** [#4787](https://github.com/docker/docker-agent/pull/4787) — safety classifier no longer auto-approves file-writing `sort` / `tree` options
-- **VirusTotal/yara-x** [#833](https://github.com/VirusTotal/yara-x/pull/833) [#829](https://github.com/VirusTotal/yara-x/pull/829) — `--ignore-module` covers native modules, plus `magic` module docs
-- **projectdiscovery/nuclei** [#8109](https://github.com/projectdiscovery/nuclei/pull/8109) — caches DSL expressions, improving evaluation performance by up to 9.25×
-- **radareorg/radare2** [#27203](https://github.com/radareorg/radare2/pull/27203) [#27204](https://github.com/radareorg/radare2/pull/27204) — value ruler for `p==` histogram; `Cs` rejects unexpected arguments
-- **microsoft/typespec** [#12465](https://github.com/microsoft/typespec/pull/12465) — formatter handles comments inside imports & empty literals
+### Open-Source Contributions
 
-### also:
-awslabs/llrt [#1864](https://github.com/awslabs/llrt/pull/1864) [#1865](https://github.com/awslabs/llrt/pull/1865) ·
-python-pillow/Pillow [#10381](https://github.com/python-pillow/Pillow/pull/10381) ·
-projectdiscovery/httpx [#2693](https://github.com/projectdiscovery/httpx/pull/2693) ·
-projectdiscovery/nuclei [#7959](https://github.com/projectdiscovery/nuclei/pull/7959) .
-projectdiscovery/subfinder [#1986](https://github.com/projectdiscovery/subfinder/pull/1986) ·
-bettercap [#1313](https://github.com/bettercap/bettercap/pull/1313) ·
-strace [#434](https://github.com/strace/strace/pull/434) ·
-mvt [#984](https://github.com/mvt-project/mvt/pull/984) ·
-frida-tools [#209](https://github.com/frida/frida-tools/pull/209) ·
-fastfetch [#2694](https://github.com/fastfetch-cli/fastfetch/pull/2694) [#2695](https://github.com/fastfetch-cli/fastfetch/pull/2695) [#2696](https://github.com/fastfetch-cli/fastfetch/pull/2696) ·
-opentelemetry-collector-contrib [#52648](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52648) ·
-awslabs/amazon-documentdb-tools [#217](https://github.com/awslabs/amazon-documentdb-tools/pull/217) ·
-graphql-core [#295](https://github.com/graphql-python/graphql-core/pull/295) ·
-tabularis [#1355](https://github.com/TabularisDB/tabularis/pull/1355) ·
-Orkas [#140](https://github.com/Orkas-AI/Orkas/pull/140) ·
-wigolo [#667](https://github.com/KnockOutEZ/wigolo/pull/667) ·
+#### Selected Contributions
+
+- **apache/airflow** [#76142](https://github.com/apache/airflow/pull/76142) — Fixed a secrets-masking vulnerability involving overlapping secrets.
+- **docker/docker-agent** [#4787](https://github.com/docker/docker-agent/pull/4787) — Fixed a safety-classifier bypass involving file-writing `sort` and `tree` options.
+- **bitwarden/clients** [#24423](https://github.com/bitwarden/clients/pull/24423) — Prevented credential data loss when importing KeePass2 XML files with duplicate keys.
+- **projectdiscovery/nuclei** [#8109](https://github.com/projectdiscovery/nuclei/pull/8109) — Cached DSL expressions, improving evaluation performance by up to 9.25×.
+- **open-telemetry/opentelemetry-collector-contrib** [#52648](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52648) — Fixed an infinite parsing loop involving repeated `strptime` directives.
+- **abhigyanpatwari/GitNexus** [#4276](https://github.com/abhigyanpatwari/GitNexus/pull/4276) — Bundled the parsing worker, reducing startup time by approximately 8×.
+- **awslabs/llrt** [#1865](https://github.com/awslabs/llrt/pull/1865) — Fixed Web API compatibility issues in `structuredClone`, `URLSearchParams` and `Headers`.
+- **ggml-org/llama.cpp** [#31631](https://github.com/ggml-org/llama.cpp/pull/31631) — Added validation for GGUF tokenizer merge pairs.
+- **redis/redis-py** [#4556](https://github.com/redis/redis-py/pull/4556) — Fixed `CLIENT LIST` parsing for fields containing non-newline control characters.
+- **apache/kafka** [#24069](https://github.com/apache/kafka/pull/24069) — Added negative-size validation to `ByteBufferAccessor`, hardening deserialization.
+- **awslabs/llrt** [#1864](https://github.com/awslabs/llrt/pull/1864) — Improved Node.js Buffer encoding compatibility and `Buffer.concat` handling.
+- **strace/strace** [#434](https://github.com/strace/strace/pull/434) — Added decoding support for transparent proxy socket options.
+
+#### Additional Contributions
+
+### Also:
+
 aws/amazon-eks-pod-identity-webhook [#323](https://github.com/aws/amazon-eks-pod-identity-webhook/pull/323) ·
+microsoft/typespec [#12465](https://github.com/microsoft/typespec/pull/12465) ·
+frida-tools [#209](https://github.com/frida/frida-tools/pull/209) ·
+VirusTotal/yara-x [#833](https://github.com/VirusTotal/yara-x/pull/833) [#829](https://github.com/VirusTotal/yara-x/pull/829) ·
+projectdiscovery/httpx [#2693](https://github.com/projectdiscovery/httpx/pull/2693) ·
+graphql-core [#295](https://github.com/graphql-python/graphql-core/pull/295) ·
+projectdiscovery/subfinder [#1986](https://github.com/projectdiscovery/subfinder/pull/1986) ·
+awslabs/amazon-documentdb-tools [#217](https://github.com/awslabs/amazon-documentdb-tools/pull/217) ·
+wigolo [#667](https://github.com/KnockOutEZ/wigolo/pull/667) ·
+projectdiscovery/nuclei [#7959](https://github.com/projectdiscovery/nuclei/pull/7959) ·
+mvt [#984](https://github.com/mvt-project/mvt/pull/984) ·
+python-pillow/Pillow [#10381](https://github.com/python-pillow/Pillow/pull/10381) ·
+tabularis [#1355](https://github.com/TabularisDB/tabularis/pull/1355) ·
+radareorg/radare2 [#27203](https://github.com/radareorg/radare2/pull/27203) [#27204](https://github.com/radareorg/radare2/pull/27204) ·
+bettercap [#1313](https://github.com/bettercap/bettercap/pull/1313) ·
+fastfetch [#2694](https://github.com/fastfetch-cli/fastfetch/pull/2694) [#2695](https://github.com/fastfetch-cli/fastfetch/pull/2695) [#2696](https://github.com/fastfetch-cli/fastfetch/pull/2696) ·
 CrowdStrike/falconpy [#1523](https://github.com/CrowdStrike/falconpy/pull/1523) ·
-GitNexus [#4276](https://github.com/abhigyanpatwari/GitNexus/pull/4276)
+Orkas [#140](https://github.com/Orkas-AI/Orkas/pull/140)
 
