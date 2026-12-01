@@ -32,6 +32,8 @@ Interested in collaborating or discussing opportunities?
 - **redis/redis-py** [#4556](https://github.com/redis/redis-py/pull/4556) — Fixed `CLIENT LIST` parsing for fields containing non-newline control characters.
 - **apache/kafka** [#24069](https://github.com/apache/kafka/pull/24069) — Added negative-size validation to `ByteBufferAccessor`, hardening deserialization.
 - **awslabs/llrt** [#1864](https://github.com/awslabs/llrt/pull/1864) — Improved Node.js Buffer encoding compatibility and `Buffer.concat` handling.
+- **microsoft/typespec** [#12465](https://github.com/microsoft/typespec/pull/12465) — Fixed formatter issues involving import comments and empty literals.
+- **VirusTotal/yara-x** [#833](https://github.com/VirusTotal/yara-x/pull/833) — Fixed `--ignore-module` handling for native modules.
 - **strace/strace** [#434](https://github.com/strace/strace/pull/434) — Added decoding support for transparent proxy socket options.
 
 #### Additional Contributions
@@ -39,9 +41,8 @@ Interested in collaborating or discussing opportunities?
 ### Also:
 
 aws/amazon-eks-pod-identity-webhook [#323](https://github.com/aws/amazon-eks-pod-identity-webhook/pull/323) ·
-microsoft/typespec [#12465](https://github.com/microsoft/typespec/pull/12465) ·
 frida-tools [#209](https://github.com/frida/frida-tools/pull/209) ·
-VirusTotal/yara-x [#833](https://github.com/VirusTotal/yara-x/pull/833) [#829](https://github.com/VirusTotal/yara-x/pull/829) ·
+VirusTotal/yara-x [#829](https://github.com/VirusTotal/yara-x/pull/829) ·
 projectdiscovery/httpx [#2693](https://github.com/projectdiscovery/httpx/pull/2693) ·
 graphql-core [#295](https://github.com/graphql-python/graphql-core/pull/295) ·
 projectdiscovery/subfinder [#1986](https://github.com/projectdiscovery/subfinder/pull/1986) ·
