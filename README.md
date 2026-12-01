@@ -25,6 +25,7 @@ Interested in collaborating or discussing opportunities?
 - **docker/docker-agent** [#4787](https://github.com/docker/docker-agent/pull/4787) — Fixed a safety-classifier bypass involving file-writing `sort` and `tree` options.
 - **bitwarden/clients** [#24423](https://github.com/bitwarden/clients/pull/24423) — Prevented credential data loss when importing KeePass2 XML files with duplicate keys.
 - **projectdiscovery/nuclei** [#8109](https://github.com/projectdiscovery/nuclei/pull/8109) — Cached DSL expressions, improving evaluation performance by up to 9.25×.
+- **puppeteer/puppeteer** [#15695](https://github.com/puppeteer/puppeteer/pull/15695) — Fixed ElementHandle.click() handling of covered elements, including sticky headers, with scrolling and click-point validation.
 - **open-telemetry/opentelemetry-collector-contrib** [#52648](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52648) — Fixed an infinite parsing loop involving repeated `strptime` directives.
 - **abhigyanpatwari/GitNexus** [#4276](https://github.com/abhigyanpatwari/GitNexus/pull/4276) — Bundled the parsing worker, reducing startup time by approximately 8×.
 - **awslabs/llrt** [#1865](https://github.com/awslabs/llrt/pull/1865) — Fixed Web API compatibility issues in `structuredClone`, `URLSearchParams` and `Headers`.
