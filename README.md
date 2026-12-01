@@ -17,7 +17,7 @@ Interested in collaborating or discussing opportunities?
 - **[Wifi-Strike](https://github.com/arxhr007/wifistrike)** — Pure-Python automated WiFi deauther & packet injection. `python`
 
 
-### Open-Source Contributions
+### Open Source Contributions
 
 #### Top Contributions
 
