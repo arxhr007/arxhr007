@@ -19,7 +19,7 @@ Interested in collaborating or discussing opportunities?
 
 ### Open-Source Contributions
 
-#### Selected Contributions
+#### Top Contributions
 
 - **apache/airflow** [#76142](https://github.com/apache/airflow/pull/76142) — Fixed a secrets-masking vulnerability involving overlapping secrets.
 - **docker/docker-agent** [#4787](https://github.com/docker/docker-agent/pull/4787) — Fixed a safety-classifier bypass involving file-writing `sort` and `tree` options.
