@@ -24,9 +24,9 @@ Interested in collaborating or discussing opportunities?
 - **apache/airflow** [#76142](https://github.com/apache/airflow/pull/76142) — Fixed a secrets-masking vulnerability involving overlapping secrets.
 - **docker/docker-agent** [#4787](https://github.com/docker/docker-agent/pull/4787) — Fixed a safety-classifier bypass involving file-writing `sort` and `tree` options.
 - **bitwarden/clients** [#24423](https://github.com/bitwarden/clients/pull/24423) — Prevented credential data loss when importing KeePass2 XML files with duplicate keys.
-- **projectdiscovery/nuclei** [#8109](https://github.com/projectdiscovery/nuclei/pull/8109) — Cached DSL expressions, improving evaluation performance by up to 9.25×.
-- **puppeteer/puppeteer** [#15695](https://github.com/puppeteer/puppeteer/pull/15695) — Fixed ElementHandle.click() handling of covered elements, including sticky headers, with scrolling and click-point validation.
-- **open-telemetry/opentelemetry-collector-contrib** [#52648](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52648) — Fixed an infinite parsing loop involving repeated `strptime` directives.
+- **projectdiscovery/nuclei** [#8333](https://github.com/projectdiscovery/nuclei/pull/8333) — Reduced credential-redaction CPU usage by 95%.
+- **puppeteer/puppeteer** [#15695](https://github.com/puppeteer/puppeteer/pull/15695) — Fixed click handling for elements obscured by sticky headers and overlays.
+- **open-telemetry/opentelemetry-collector-contrib** [#52648](https://github.com/open-telemetry/opentelemetry-collector-contrib/pull/52648) — Fixed an infinite parsing loop in repeated `strptime` directives.
 - **abhigyanpatwari/GitNexus** [#4276](https://github.com/abhigyanpatwari/GitNexus/pull/4276) — Bundled the parsing worker, reducing startup time by approximately 8×.
 - **awslabs/llrt** [#1865](https://github.com/awslabs/llrt/pull/1865) — Fixed Web API compatibility issues in `structuredClone`, `URLSearchParams` and `Headers`.
 - **ggml-org/llama.cpp** [#31631](https://github.com/ggml-org/llama.cpp/pull/31631) — Added validation for GGUF tokenizer merge pairs.
@@ -49,7 +49,7 @@ graphql-core [#295](https://github.com/graphql-python/graphql-core/pull/295) ·
 projectdiscovery/subfinder [#1986](https://github.com/projectdiscovery/subfinder/pull/1986) ·
 awslabs/amazon-documentdb-tools [#217](https://github.com/awslabs/amazon-documentdb-tools/pull/217) ·
 wigolo [#667](https://github.com/KnockOutEZ/wigolo/pull/667) ·
-projectdiscovery/nuclei [#7959](https://github.com/projectdiscovery/nuclei/pull/7959) ·
+projectdiscovery/nuclei [#7959](https://github.com/projectdiscovery/nuclei/pull/7959) [#8109](https://github.com/projectdiscovery/nuclei/pull/8109)·
 mvt [#984](https://github.com/mvt-project/mvt/pull/984) ·
 python-pillow/Pillow [#10381](https://github.com/python-pillow/Pillow/pull/10381) ·
 tabularis [#1355](https://github.com/TabularisDB/tabularis/pull/1355) ·
