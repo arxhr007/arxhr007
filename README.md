@@ -16,7 +16,6 @@ Interested in collaborating or discussing opportunities?
 - **[Sandbox-Detection](https://github.com/arxhr007/Sandbox-Detection-Techniques)** — Advanced sandbox / VM detection techniques. `c`
 - **[Wifi-Strike](https://github.com/arxhr007/wifistrike)** — Pure-Python automated WiFi deauther & packet injection. `python`
 
-
 ### Open Source Contributions
 
 #### Top Contributions
@@ -37,8 +36,6 @@ Interested in collaborating or discussing opportunities?
 - **VirusTotal/yara-x** [#833](https://github.com/VirusTotal/yara-x/pull/833) — Fixed `--ignore-module` handling for native modules.
 - **strace/strace** [#434](https://github.com/strace/strace/pull/434) — Added decoding support for transparent proxy socket options.
 
-#### Additional Contributions
-
 ### Also:
 
 aws/amazon-eks-pod-identity-webhook [#323](https://github.com/aws/amazon-eks-pod-identity-webhook/pull/323) ·
@@ -58,4 +55,3 @@ bettercap [#1313](https://github.com/bettercap/bettercap/pull/1313) ·
 fastfetch [#2694](https://github.com/fastfetch-cli/fastfetch/pull/2694) [#2695](https://github.com/fastfetch-cli/fastfetch/pull/2695) [#2696](https://github.com/fastfetch-cli/fastfetch/pull/2696) ·
 CrowdStrike/falconpy [#1523](https://github.com/CrowdStrike/falconpy/pull/1523) ·
 Orkas [#140](https://github.com/Orkas-AI/Orkas/pull/140)
-
