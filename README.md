@@ -8,7 +8,7 @@ Interested in collaborating or discussing opportunities?
 - **Email:** [aaron123thomas098@gmail.com](mailto:aaron123thomas098@gmail.com)
 ### projects :
 
-- **[Aliens-Eye](https://github.com/arxhr007/Aliens_eye)** — AI-powered OSINT engine mapping 7,700+ social identities. `python · bash` -5k stars
+- **[Aliens-Eye](https://github.com/arxhr007/Aliens_eye)** — AI-powered OSINT engine mapping 7,700+ social identities. `python · bash`
 - **[lxask](https://github.com/arxhr007/lxask)** — Offline Linux command assistant, 1.5B local model, no GPU, ~2s/answer. `rust · llama.cpp · lora`
 - **[NeuroLearn](https://github.com/arxhr007/neurolearn)** — Malayalam adaptive AI tutor for neurodivergent learners. `fastapi · langgraph · chromadb`
 - **[Amma](https://github.com/arxhr007/amma)** — A Malayalam programming language & interpreter. `rust`
