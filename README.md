@@ -1,5 +1,5 @@
 CSE undergrad · full-stack & AI/ML engineer · from Rust interpreters to government CMS & LMS platforms.
-used to do cybersecurity & reverse engineering — now building LLM apps and AI agents.
+used to do cybersecurity & reverse engineering, now building LLM apps and AI agents.
 
 [portfolio](https://arxhr007.github.io/) · [blog](https://arxhr007.github.io/blog) · [resume](https://arxhr007.github.io/Aaron_Thomas.pdf) 
 
